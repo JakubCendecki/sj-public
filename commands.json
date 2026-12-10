@@ -1,0 +1,914 @@
+{
+ "version": 1,
+ "updated": "2026-12-10",
+ "categories": [
+  {
+   "name": "Czat i zabawa",
+   "commands": [
+    {
+     "name": "!chcebana",
+     "aliases": [],
+     "usage": "!chcebana",
+     "description": "prosisz o losowy timeout (krótki, średni albo jackpot). Liczy twoje i wszystkie bany.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!dnd",
+     "aliases": [],
+     "usage": "!dnd",
+     "description": "losuje postać D&D (rasa, klasa, podklasa, czasem multiklasa).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!essa",
+     "aliases": [],
+     "usage": "!essa",
+     "description": "losuje twój poziom essy (0-110%).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!gae",
+     "aliases": [],
+     "usage": "!gae",
+     "description": "gejometr, losowy wynik 0-110%.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!gigachad",
+     "aliases": [],
+     "usage": "!gigachad",
+     "description": "losowa emotka gigachada.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!iq",
+     "aliases": [],
+     "usage": "!iq",
+     "description": "losuje twoje IQ (25-210) z komentarzem.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!siur",
+     "aliases": [],
+     "usage": "!siur",
+     "description": "losuje twój przymiotnik dnia.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!kot",
+     "aliases": [
+      "!cat"
+     ],
+     "usage": "!kot",
+     "description": "losowa emotka kota.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!myboss",
+     "aliases": [
+      "!mojboss"
+     ],
+     "usage": "!myboss [opcjonalnie",
+     "description": "gra]: losowy boss z gier FromSoftware, np. !myboss ds3 albo !myboss er.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!quote",
+     "aliases": [
+      "!cytat"
+     ],
+     "usage": "!quote [opcjonalnie",
+     "description": "numer]: losowy cytat albo cytat o numerze, np. !quote 12.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Info i linki",
+   "commands": [
+    {
+     "name": "!srhelp",
+     "aliases": [
+      "!helpsr"
+     ],
+     "usage": "!srhelp",
+     "description": "lista komend song requesta.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!chat",
+     "aliases": [
+      "!komendy",
+      "!commands",
+      "!cmds"
+     ],
+     "usage": "!chat",
+     "description": "lista komend dla widzów. Do każdej możesz dopisać info, np. !flip info.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!kasyno",
+     "aliases": [
+      "!casino"
+     ],
+     "usage": "!kasyno",
+     "description": "lista gier kasyna i ogólne zasady. Zasady jednej gry: !flip info, !blackjack info itd.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!koło",
+     "aliases": [
+      "!kolo"
+     ],
+     "usage": "!koło",
+     "description": "jak działa koło fortuny (nagroda za punkty kanału na Twitchu) i co można wygrać.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!tts",
+     "aliases": [],
+     "usage": "!tts",
+     "description": "jak działa TTS (nagroda za punkty kanału na Twitchu): co bot przeczyta, a czego nie.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!napis",
+     "aliases": [],
+     "usage": "!napis",
+     "description": "jak działa nagroda „Napis” (punkty kanału na Twitchu): tekst na dole ekranu przez 15 s.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!anime",
+     "aliases": [],
+     "usage": "!anime",
+     "description": "link do listy anime.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!donate",
+     "aliases": [
+      "!tip"
+     ],
+     "usage": "!donate",
+     "description": "link do wsparcia na Tipply.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!playlist",
+     "aliases": [
+      "!music",
+      "!muzyka"
+     ],
+     "usage": "!music",
+     "description": "link do playlisty.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!twitch",
+     "aliases": [],
+     "usage": "!twitch",
+     "description": "link do kanału na Twitchu.",
+     "platforms": [
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!yt",
+     "aliases": [
+      "!youtube"
+     ],
+     "usage": "!yt",
+     "description": "link do kanału na YouTube.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Statystyki",
+   "commands": [
+    {
+     "name": "!followtime",
+     "aliases": [
+      "!followage",
+      "!follow"
+     ],
+     "usage": "!followtime [opcjonalnie",
+     "description": "nick]: jak długo obserwujesz kanał (albo inna osoba). Tylko Twitch.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!watchtime",
+     "aliases": [
+      "!wt",
+      "!viewtime"
+     ],
+     "usage": "!watchtime [opcjonalnie",
+     "description": "nick]: łączny czas oglądania (szacunek) twój albo innej osoby.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!streamtime",
+     "aliases": [],
+     "usage": "!streamtime [opcjonalnie",
+     "description": "twitch|yt]: łączny czas streamów na obu platformach albo na wybranej.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!uptime",
+     "aliases": [],
+     "usage": "!uptime",
+     "description": "jak długo trwa obecny stream.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!accountage",
+     "aliases": [
+      "!accage",
+      "!wiekkonta"
+     ],
+     "usage": "!accountage [opcjonalnie",
+     "description": "nick]: wiek konta na Twitchu twój albo innej osoby.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Gold, rangi, rankingi",
+   "commands": [
+    {
+     "name": "!daily",
+     "aliases": [],
+     "usage": "!daily",
+     "description": "darmowy gold raz na stream (tylko na żywo). Seria kolejnych streamów daje więcej.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!profil",
+     "aliases": [],
+     "usage": "!profil [opcjonalnie",
+     "description": "nick]: ranga, gold, EXP do następnej rangi i mnożniki. !profil staż: czas, seria, wiadomości, rocznica. !profil top: 3 najlepsze miejsca w !top.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!top",
+     "aliases": [
+      "!ranking",
+      "!leaderboard"
+     ],
+     "usage": "!top <kategoria>",
+     "description": "TOP 5 (Twitch i YouTube razem) i twoje miejsce. Kategorie: gold, czas, kasyno, kolo, seria, pvp, wiadomosci, wyprawy, donate, bits, ban, nagrody.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!rankup",
+     "aliases": [
+      "!awans"
+     ],
+     "usage": "!rankup",
+     "description": "awans na następną rangę, gdy masz dość golda i EXP (próg schodzi z konta). Sprawdź: !rank",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!przelew",
+     "aliases": [
+      "!daj",
+      "!give"
+     ],
+     "usage": "!przelew @nick [kwota]",
+     "description": "przelewasz gold innej osobie (ta sama platforma). Podatek rośnie z kwotą: do 10k 5%, 10-50k 10%, powyżej 15%. Najmniej 100 golda.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!kup",
+     "aliases": [],
+     "usage": "!kup [nazwa]",
+     "description": "nagrody, kurs w kasynie i głosowanie na filtr kamerki za gold, np. !kup flashbang. Cennik: !kup. Zakup raz na 30 min, sklep co 10 min (prestiż: 2).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!unlocked",
+     "aliases": [
+      "!odblokowane"
+     ],
+     "usage": "!unlocked",
+     "description": "komendy odblokowane twoją rangą (po prestiżu wszystkie).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!rank",
+     "aliases": [
+      "!ranga"
+     ],
+     "usage": "!rank",
+     "description": "twoja ranga, gold/min i ile brakuje do następnej.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!prestiż",
+     "aliases": [
+      "!prestiz"
+     ],
+     "usage": "!prestiż",
+     "description": "na najwyższej randze od razu robisz prestiż za gold (gold, EXP i ranga od zera, stałe bonusy). Bez warunków pokazuje, czego brakuje i co daje.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Kasyno",
+   "commands": [
+    {
+     "name": "!dobierz",
+     "aliases": [
+      "!hit"
+     ],
+     "usage": "!dobierz",
+     "description": "w blackjacku bierzesz kolejną kartę.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!poddaj",
+     "aliases": [
+      "!surrender"
+     ],
+     "usage": "!poddaj",
+     "description": "kończysz partię blackjacka, wraca połowa stawki.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!pas",
+     "aliases": [
+      "!stand"
+     ],
+     "usage": "!pas",
+     "description": "w blackjacku zostajesz przy swoich kartach, dobiera kasyno.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!bj",
+     "aliases": [
+      "!blackjack",
+      "!oczko"
+     ],
+     "usage": "!blackjack <kwota>",
+     "description": "partia blackjacka, potem !dobierz, !pas albo !poddaj. Na start nikt nie dostaje 21 z dwóch kart. Po 5 min bez ruchu partia jest poddana.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!flip",
+     "aliases": [
+      "!coinflip",
+      "!flipcoin",
+      "!moneta",
+      "!coin"
+     ],
+     "usage": "!flip [opcjonalnie",
+     "description": "o|r] <kwota>: rzut monetą, orzeł albo reszka, wygrana ×2. Kwota: 500, 2k, 50%, all.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!gamba",
+     "aliases": [
+      "!gamble"
+     ],
+     "usage": "!gamble <kwota>",
+     "description": "ukryty rzut kością, wygrana od ×1,5 do ×2,5. Kwota: 500, 2k, 50%, all.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!ruletka",
+     "aliases": [
+      "!roulette"
+     ],
+     "usage": "!ruletka <zakład> <kwota>",
+     "description": "czerwone, czarne, parzyste, nieparzyste ×2 albo liczba 0-36 (0 = zielone) ×36; przy 0 kolor i parzystość przegrywają.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!slots",
+     "aliases": [
+      "!slot",
+      "!sloty",
+      "!automat"
+     ],
+     "usage": "!slots <kwota>",
+     "description": "trzy bębny, para albo trzy takie same wygrywają, 7️⃣7️⃣7️⃣ ×50.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!wyniki",
+     "aliases": [
+      "!casinostats"
+     ],
+     "usage": "!wyniki [opcjonalnie",
+     "description": "nick]: statystyki kasyna: gry, % wygranych, bilans, rekord, najdłuższa seria.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Rajd",
+   "commands": [
+    {
+     "name": "!atak",
+     "aliases": [],
+     "usage": "!atak",
+     "description": "w rajdzie na bossa wpisz raz, potem atakujesz sam co 10 s (szybciej z poziomem RPG). Obrażenia: k20 + premia RPG. Wygrana: gold i EXP; porażka: ranna postać.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Giveaway",
+   "commands": [
+    {
+     "name": "!join",
+     "aliases": [
+      "!dolacz",
+      "!dołącz"
+     ],
+     "usage": "!join",
+     "description": "zgłaszasz się do trwającego giveawaya (60 s na zapisy), bot potwierdza zgłoszenie.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Song Request",
+   "commands": [
+    {
+     "name": "!song",
+     "aliases": [
+      "!piosenka"
+     ],
+     "usage": "!song",
+     "description": "jaki utwór teraz gra.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!sr",
+     "aliases": [
+      "!songrequest"
+     ],
+     "usage": "!sr <link>",
+     "description": "dodajesz utwór do kolejki. Lista komend: !srhelp",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!history",
+     "aliases": [
+      "!historia"
+     ],
+     "usage": "!history",
+     "description": "ostatnio grane utwory.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!when",
+     "aliases": [
+      "!kiedy"
+     ],
+     "usage": "!when",
+     "description": "kiedy zagra twój utwór.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!queue",
+     "aliases": [
+      "!kolejka",
+      "!songqueue"
+     ],
+     "usage": "!queue",
+     "description": "kolejka utworów.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!skip",
+     "aliases": [
+      "!next"
+     ],
+     "usage": "!skip",
+     "description": "głosujesz za pominięciem utworu.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!wrongsong",
+     "aliases": [
+      "!songwrong",
+      "!cofnij"
+     ],
+     "usage": "!wrongsong",
+     "description": "usuwasz swój ostatni utwór z kolejki.",
+     "platforms": [
+      "twitch"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "Death Counter",
+   "commands": [
+    {
+     "name": "!boss",
+     "aliases": [
+      "!b"
+     ],
+     "usage": "!boss <nazwa>",
+     "description": "statystyki bossa z obecnego runa. Nazwa nie musi być dokładna.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    }
+   ]
+  },
+  {
+   "name": "RPG",
+   "commands": [
+    {
+     "name": "!klasa",
+     "aliases": [],
+     "usage": "!klasa [opcjonalnie",
+     "description": "1-4]: tworzysz postać RPG: 1 Wojownik, 2 Łucznik, 3 Mag, 4 Kleryk. Samo !klasa losuje.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!orkbic",
+     "aliases": [
+      "!orkbić",
+      "!bicork",
+      "!bićork"
+     ],
+     "usage": "!orkbic",
+     "description": "walka z losowym potworem z jednej z 10 krain (czasem elita, boss, rzadko legenda). Wygrana: gold, EXP i PD; porażka: chwila leczenia (prestiż: 1).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "prestiż 1"
+    },
+    {
+     "name": "!postać",
+     "aliases": [
+      "!postac"
+     ],
+     "usage": "!postać",
+     "description": "twoja postać RPG: klasa, poziom, PD, potwory, bossowie, legendy, pojedynki.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!respec",
+     "aliases": [],
+     "usage": "!respec",
+     "description": "od razu porzucasz klasę RPG (poziom i PD od zera, statystyki zostają), potem nowa przez !klasa. Raz na 7 dni.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!ekspedycja",
+     "aliases": [
+      "!wyprawa"
+     ],
+     "usage": "!wyprawa",
+     "description": "wyprawa 45-60 min (krócej z rangą, poziomem, prestiżem); wraca sama z goldem, EXP i PD. Powrót przed czasem: !wyprawa zakończ, mniej nagrody (ranga: Sigma).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Sigma"
+    }
+   ]
+  },
+  {
+   "name": "Komendy rang",
+   "commands": [
+    {
+     "name": "!addquote",
+     "aliases": [
+      "!dodajcytat"
+     ],
+     "usage": "!addquote <treść>",
+     "description": "dodajesz cytat (ranga: Alfa i Omega).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Alfa i Omega"
+    },
+    {
+     "name": "!timeout",
+     "aliases": [],
+     "usage": "!timeout <nick>",
+     "description": "zaczynasz głosowanie czatu za timeoutem tej osoby (losowo 1-10 min). Inni głosują samym !timeout przez 60 s (prestiż: 5).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "prestiż 5"
+    },
+    {
+     "name": "!maciek",
+     "aliases": [
+      "!backseat"
+     ],
+     "usage": "!maciek",
+     "description": "licznik maćkowania (nieproszonych porad), +1 za każde użycie.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": null
+    },
+    {
+     "name": "!trawa",
+     "aliases": [],
+     "usage": "!trawa",
+     "description": "ile wiadomości napisałeś na tym streamie (ranga: Gigachad).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Gigachad"
+    },
+    {
+     "name": "!twojastara",
+     "aliases": [],
+     "usage": "!twojastara",
+     "description": "losowy roast twojej starej (ranga: Gigachad).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Gigachad"
+    },
+    {
+     "name": "!debil",
+     "aliases": [],
+     "usage": "!debil",
+     "description": "licznik „streamer jest debilem” na tym streamie i łącznie (ranga: Peppe).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Peppe"
+    },
+    {
+     "name": "!rizz",
+     "aliases": [],
+     "usage": "!rizz @nick",
+     "description": "losowy tekst na podryw do innej osoby (ranga: Peppe).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Peppe"
+    },
+    {
+     "name": "!stopy",
+     "aliases": [],
+     "usage": "!stopy",
+     "description": "losowa ocena twoich stóp (ranga: Sigma).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Sigma"
+    },
+    {
+     "name": "!napad",
+     "aliases": [
+      "!okradnij",
+      "!steal"
+     ],
+     "usage": "!napad @nick",
+     "description": "próba kradzieży 10% golda innej osoby; złapany dostaje timeout (ranga: Szef).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Szef"
+    },
+    {
+     "name": "!pvp",
+     "aliases": [
+      "!duel",
+      "!pojedynek"
+     ],
+     "usage": "!pvp @nick [opcjonalnie",
+     "description": "kwota]: pojedynek o gold (obie strony z postacią RPG, ranga: Szef). Przyjęcie: !pvp accept [opcjonalnie: nick].",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "requirement": "ranga Szef"
+    }
+   ]
+  }
+ ]
+}
