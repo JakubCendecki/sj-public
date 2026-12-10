@@ -4,6 +4,7 @@
  "categories": [
   {
    "name": "Czat",
+   "blurb": "Zabawy, losowania i giveaway",
    "commands": [
     {
      "name": "!quote",
@@ -152,6 +153,7 @@
   },
   {
    "name": "Kasyno",
+   "blurb": "Gry o gold: moneta, ruletka, sloty, blackjack",
    "commands": [
     {
      "name": "!kasyno",
@@ -293,6 +295,7 @@
   },
   {
    "name": "Punkty",
+   "blurb": "Gold, EXP, profil, awans i rankingi",
    "commands": [
     {
      "name": "!daily",
@@ -387,6 +390,7 @@
   },
   {
    "name": "Rangi",
+   "blurb": "Komendy za rangę i prestiż, sklep za gold",
    "commands": [
     {
      "name": "!debil",
@@ -523,6 +527,7 @@
   },
   {
    "name": "RPG",
+   "blurb": "Postać, walki, wyprawy i rajd na bossa",
    "commands": [
     {
      "name": "!klasa",
@@ -602,6 +607,7 @@
   },
   {
    "name": "Muzyka",
+   "blurb": "Song Request: dodaj utwór i sprawdź kolejkę",
    "commands": [
     {
      "name": "!sr",
@@ -717,6 +723,7 @@
   },
   {
    "name": "Info",
+   "blurb": "Linki, statystyki i jak działają nagrody",
    "commands": [
     {
      "name": "!chat",
