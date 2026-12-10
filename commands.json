@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "categories": [
   {
    "name": "Czat",
@@ -17,6 +17,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -28,6 +29,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -41,6 +43,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -52,6 +55,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -63,6 +67,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -74,6 +79,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -85,6 +91,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -98,6 +105,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -109,6 +117,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -122,6 +131,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -133,6 +143,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -142,11 +153,12 @@
       "!dołącz"
      ],
      "usage": "!join",
-     "description": "zgłaszasz się do trwającego giveawaya. Nagroda to niespodzianka.",
+     "description": "zgłaszasz się do trwającego giveawaya.",
      "platforms": [
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     }
    ]
@@ -166,6 +178,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -182,6 +195,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     },
     {
@@ -195,6 +209,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     },
     {
@@ -210,6 +225,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     },
     {
@@ -224,6 +240,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     },
     {
@@ -237,6 +254,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 0,
      "requirement": null
     },
     {
@@ -250,6 +268,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 0,
      "requirement": null
     },
     {
@@ -263,6 +282,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 0,
      "requirement": null
     },
     {
@@ -276,6 +296,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     },
     {
@@ -289,6 +310,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     }
    ]
@@ -306,6 +328,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -317,6 +340,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -330,6 +354,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -343,6 +368,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -356,6 +382,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -370,6 +397,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -384,6 +412,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     }
    ]
@@ -401,6 +430,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 1,
      "requirement": "Ranga Peppe"
     },
     {
@@ -412,6 +442,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": "Ranga Peppe"
     },
     {
@@ -423,6 +454,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": "Ranga Sigma"
     },
     {
@@ -434,6 +466,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": "Ranga Gigachad"
     },
     {
@@ -445,6 +478,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": "Ranga Gigachad"
     },
     {
@@ -459,6 +493,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 30,
      "requirement": "Ranga Szef"
     },
     {
@@ -473,6 +508,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 60,
      "requirement": "Ranga Szef"
     },
     {
@@ -486,6 +522,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": "Ranga Alfa i Omega"
     },
     {
@@ -499,6 +536,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": "Ranga Alfa i Omega"
     },
     {
@@ -510,6 +548,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": "Prestiż 2"
     },
     {
@@ -521,6 +560,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": "Prestiż 5"
     }
    ]
@@ -538,6 +578,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     },
     {
@@ -551,6 +592,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -566,6 +608,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 30,
      "requirement": "Prestiż 1"
     },
     {
@@ -579,6 +622,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": "Ranga Sigma"
     },
     {
@@ -590,6 +634,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 15,
      "requirement": null
     },
     {
@@ -601,6 +646,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 0,
      "requirement": null
     }
    ]
@@ -619,6 +665,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 1,
      "requirement": null
     },
     {
@@ -631,6 +678,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -644,6 +692,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -656,6 +705,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -668,6 +718,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -680,6 +731,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -693,6 +745,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 1,
      "requirement": null
     },
     {
@@ -705,6 +758,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 0,
      "requirement": null
     },
     {
@@ -717,6 +771,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 5,
      "requirement": null
     }
    ]
@@ -738,6 +793,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -750,16 +806,7 @@
      "platforms": [
       "twitch"
      ],
-     "requirement": null
-    },
-    {
-     "name": "!twitch",
-     "aliases": [],
-     "usage": "!twitch",
-     "description": "kanał na Twitchu.",
-     "platforms": [
-      "youtube"
-     ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -774,6 +821,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -785,6 +833,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -798,6 +847,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -810,6 +860,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -820,6 +871,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -830,6 +882,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 5,
      "requirement": null
     },
     {
@@ -844,6 +897,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -857,6 +911,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -870,6 +925,7 @@
      "platforms": [
       "twitch"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -881,6 +937,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -892,6 +949,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 10,
      "requirement": null
     },
     {
@@ -905,6 +963,7 @@
       "twitch",
       "youtube"
      ],
+     "cooldown": 0,
      "requirement": null
     }
    ]
