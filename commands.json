@@ -695,7 +695,7 @@
       "!vol"
      ],
      "usage": "!volume",
-     "description": "głośność Song Requesta. Zmienia ją moderator, np. !volume 40 albo !volume +5.",
+     "description": "głośność Song Requesta.",
      "platforms": [
       "twitch"
      ],
