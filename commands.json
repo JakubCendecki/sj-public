@@ -197,9 +197,9 @@
      "requirement": null
     },
     {
-     "name": "!bj",
+     "name": "!blackjack",
      "aliases": [
-      "!blackjack",
+      "!bj",
       "!oczko"
      ],
      "usage": "!blackjack <kwota>",
@@ -250,9 +250,9 @@
      "requirement": null
     },
     {
-     "name": "!gamba",
+     "name": "!gamble",
      "aliases": [
-      "!gamble"
+      "!gamba"
      ],
      "usage": "!gamble <kwota>",
      "description": "ukryty rzut kością, wygrana od ×1,5 do ×2,5. Kwota: 500, 2k, 50%, all.",
@@ -550,9 +550,9 @@
      "requirement": "Prestiż 1"
     },
     {
-     "name": "!ekspedycja",
+     "name": "!wyprawa",
      "aliases": [
-      "!wyprawa"
+      "!ekspedycja"
      ],
      "usage": "!wyprawa",
      "description": "[Ranga Sigma] wyprawa, która wraca sama z goldem, EXP i PD. Powrót przed czasem: !wyprawa zakończ, mniej nagrody.",
@@ -719,9 +719,9 @@
      "requirement": null
     },
     {
-     "name": "!playlist",
+     "name": "!music",
      "aliases": [
-      "!music",
+      "!playlist",
       "!muzyka"
      ],
      "usage": "!music",
