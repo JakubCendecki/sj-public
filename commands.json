@@ -37,7 +37,8 @@
     {
      "name": "!myboss",
      "aliases": [
-      "!mojboss"
+      "!mojboss",
+      "!mójboss"
      ],
      "usage": "!myboss [opcjonalnie: gra]",
      "description": "Twój boss z gier FromSoftware, np. !myboss elden.",
@@ -146,7 +147,9 @@
     },
     {
      "name": "!chcebana",
-     "aliases": [],
+     "aliases": [
+      "!vanish"
+     ],
      "usage": "!chcebana",
      "description": "timeout na własne życzenie.",
      "platforms": [
@@ -198,7 +201,6 @@
      "name": "!flip",
      "aliases": [
       "!coinflip",
-      "!flipcoin",
       "!moneta",
       "!coin"
      ],
@@ -611,7 +613,9 @@
    "commands": [
     {
      "name": "!klasa",
-     "aliases": [],
+     "aliases": [
+      "!class"
+     ],
      "usage": "!klasa [opcjonalnie: 1-4]",
      "description": "tworzysz postać: 1 Wojownik, 2 Łucznik, 3 Mag, 4 Kleryk; bez numeru losowa.",
      "platforms": [
@@ -640,9 +644,7 @@
     {
      "name": "!orkbic",
      "aliases": [
-      "!orkbić",
-      "!bicork",
-      "!bićork"
+      "!orkbić"
      ],
      "usage": "!orkbic",
      "description": "[Prestiż 1] walka z losowym potworem. Wygrana: gold, EXP i PD. Porażka: kilka minut leczenia.",
@@ -671,7 +673,9 @@
     },
     {
      "name": "!respec",
-     "aliases": [],
+     "aliases": [
+      "!odnowa"
+     ],
      "usage": "!respec",
      "description": "od razu porzucasz klasę; raz na 7 dni.",
      "platforms": [
@@ -684,7 +688,9 @@
     },
     {
      "name": "!atak",
-     "aliases": [],
+     "aliases": [
+      "!atk"
+     ],
      "usage": "!atak",
      "description": "rajd na bossa: gdy masz postać RPG, wpisz raz, dalej bijesz sam, szybciej z wyższym poziomem. Wygrana: gold i EXP. Porażka: kilka minut leczenia.",
      "platforms": [
@@ -789,7 +795,6 @@
     {
      "name": "!wrongsong",
      "aliases": [
-      "!songwrong",
       "!cofnij"
      ],
      "usage": "!wrongsong",
@@ -839,8 +844,7 @@
      "name": "!chat",
      "aliases": [
       "!komendy",
-      "!commands",
-      "!cmds"
+      "!commands"
      ],
      "usage": "!chat",
      "description": "lista komend na czacie. Do każdej możesz dopisać info, np. !flip info.",
@@ -913,7 +917,8 @@
     {
      "name": "!koło",
      "aliases": [
-      "!kolo"
+      "!kolo",
+      "!spin"
      ],
      "usage": "!koło",
      "description": "jak działa koło fortuny i co można wygrać.",
@@ -982,7 +987,6 @@
     {
      "name": "!accountage",
      "aliases": [
-      "!accage",
       "!wiekkonta"
      ],
      "usage": "!accountage [opcjonalnie: nick]",
