@@ -18,6 +18,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -30,6 +31,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -44,6 +46,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -56,6 +59,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -68,6 +72,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -80,6 +85,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -92,6 +98,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -105,7 +112,8 @@
       "twitch",
       "youtube"
      ],
-     "cooldown": 10,
+     "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -118,6 +126,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -132,6 +141,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -144,6 +154,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -159,6 +170,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     }
    ]
@@ -179,6 +191,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -196,6 +209,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -210,6 +224,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -226,6 +241,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -241,6 +257,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -255,6 +272,7 @@
       "youtube"
      ],
      "cooldown": 0,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -269,6 +287,7 @@
       "youtube"
      ],
      "cooldown": 0,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -283,6 +302,7 @@
       "youtube"
      ],
      "cooldown": 0,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -297,6 +317,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -311,6 +332,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     }
    ]
@@ -329,6 +351,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -341,6 +364,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -355,6 +379,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -369,6 +394,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -383,6 +409,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -398,6 +425,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -413,6 +441,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     }
    ]
@@ -431,6 +460,7 @@
       "youtube"
      ],
      "cooldown": 1,
+     "globalCooldown": 0,
      "requirement": "Ranga Peppe"
     },
     {
@@ -443,6 +473,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": "Ranga Peppe"
     },
     {
@@ -455,6 +486,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": "Ranga Sigma"
     },
     {
@@ -467,6 +499,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": "Ranga Gigachad"
     },
     {
@@ -479,6 +512,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": "Ranga Gigachad"
     },
     {
@@ -494,6 +528,7 @@
       "youtube"
      ],
      "cooldown": 30,
+     "globalCooldown": 0,
      "requirement": "Ranga Szef"
     },
     {
@@ -509,6 +544,7 @@
       "youtube"
      ],
      "cooldown": 60,
+     "globalCooldown": 5,
      "requirement": "Ranga Szef"
     },
     {
@@ -523,6 +559,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": "Ranga Alfa i Omega"
     },
     {
@@ -537,6 +574,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": "Ranga Alfa i Omega"
     },
     {
@@ -549,6 +587,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": "Prestiż 2"
     },
     {
@@ -561,6 +600,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": "Prestiż 5"
     }
    ]
@@ -579,6 +619,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -593,6 +634,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -609,6 +651,7 @@
       "youtube"
      ],
      "cooldown": 30,
+     "globalCooldown": 0,
      "requirement": "Prestiż 1"
     },
     {
@@ -623,6 +666,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": "Ranga Sigma"
     },
     {
@@ -635,6 +679,7 @@
       "youtube"
      ],
      "cooldown": 15,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -647,6 +692,7 @@
       "youtube"
      ],
      "cooldown": 0,
+     "globalCooldown": 0,
      "requirement": null
     }
    ]
@@ -666,6 +712,7 @@
       "twitch"
      ],
      "cooldown": 1,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -679,6 +726,7 @@
       "twitch"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -693,6 +741,7 @@
       "twitch"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -706,6 +755,7 @@
       "twitch"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -719,6 +769,7 @@
       "twitch"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -732,6 +783,7 @@
       "twitch"
      ],
      "cooldown": 5,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -746,6 +798,7 @@
       "twitch"
      ],
      "cooldown": 1,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -759,6 +812,7 @@
       "twitch"
      ],
      "cooldown": 0,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -772,6 +826,7 @@
       "twitch"
      ],
      "cooldown": 5,
+     "globalCooldown": 5,
      "requirement": null
     }
    ]
@@ -794,6 +849,7 @@
       "youtube"
      ],
      "cooldown": 5,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -807,6 +863,7 @@
       "twitch"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -822,6 +879,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -834,6 +892,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -848,6 +907,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -861,6 +921,7 @@
       "twitch"
      ],
      "cooldown": 5,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -872,6 +933,7 @@
       "twitch"
      ],
      "cooldown": 5,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -883,6 +945,7 @@
       "twitch"
      ],
      "cooldown": 5,
+     "globalCooldown": 5,
      "requirement": null
     },
     {
@@ -898,6 +961,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -912,6 +976,7 @@
       "twitch"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -926,6 +991,7 @@
       "twitch"
      ],
      "cooldown": 10,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
@@ -938,6 +1004,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 10,
      "requirement": null
     },
     {
@@ -950,6 +1017,7 @@
       "youtube"
      ],
      "cooldown": 10,
+     "globalCooldown": 10,
      "requirement": null
     },
     {
@@ -964,6 +1032,7 @@
       "youtube"
      ],
      "cooldown": 0,
+     "globalCooldown": 0,
      "requirement": null
     }
    ]
