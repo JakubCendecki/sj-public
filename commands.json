@@ -1027,6 +1027,25 @@
      "requirement": null
     }
    ]
+  },
+  {
+   "name": "Inne",
+   "blurb": "",
+   "commands": [
+    {
+     "name": "!cele",
+     "aliases": [],
+     "usage": "!cele",
+     "description": "pokazuje na ekranie cele donate.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 0,
+     "globalCooldown": 60,
+     "requirement": null
+    }
+   ]
   }
  ]
 }
