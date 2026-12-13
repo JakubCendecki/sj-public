@@ -593,38 +593,6 @@
      "requirement": "Prestiż 2"
     },
     {
-     "name": "!koło",
-     "aliases": [
-      "!kolo",
-      "!spin"
-     ],
-     "usage": "!koło",
-     "description": "[Prestiż 3] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 000-10 000 golda i EXP, nagroda z puli (np. VIP, awatar, dźwięk), 67 albo nic, możliwy timeout. Na Twitchu też nagroda za punkty kanału.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 60,
-     "globalCooldown": 0,
-     "requirement": "Prestiż 3"
-    },
-    {
-     "name": "!skrzynka",
-     "aliases": [
-      "!open",
-      "!opening"
-     ],
-     "usage": "!skrzynka",
-     "description": "[Prestiż 3] opening skrzynki za 500 golda, raz na 60 s (wspólnie z kołem). Te same nagrody i szanse co w kole, inna animacja. Na Twitchu też nagroda za punkty kanału.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 60,
-     "globalCooldown": 0,
-     "requirement": "Prestiż 3"
-    },
-    {
      "name": "!timeout",
      "aliases": [],
      "usage": "!timeout <nick>",
@@ -957,6 +925,38 @@
      ],
      "cooldown": 0,
      "globalCooldown": 60,
+     "requirement": null
+    },
+    {
+     "name": "!koło",
+     "aliases": [
+      "!kolo",
+      "!spin"
+     ],
+     "usage": "!koło",
+     "description": "koło fortuny za punkty kanału (Twitch): 1 000-10 000 golda i EXP, nagroda z puli, 67, nic albo timeout. Od prestiżu 3 też tą komendą za 500 golda (co 60 s).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 60,
+     "globalCooldown": 0,
+     "requirement": null
+    },
+    {
+     "name": "!skrzynka",
+     "aliases": [
+      "!open",
+      "!opening"
+     ],
+     "usage": "!skrzynka",
+     "description": "opening skrzynki za punkty kanału (Twitch): te same nagrody co w kole. Od prestiżu 3 też tą komendą za 500 golda (co 60 s, wspólnie z kołem).",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 60,
+     "globalCooldown": 0,
      "requirement": null
     },
     {
