@@ -580,33 +580,20 @@
      "requirement": "Ranga Alfa i Omega"
     },
     {
-     "name": "!kup",
-     "aliases": [],
-     "usage": "!kup [nazwa]",
-     "description": "[Prestiż 2] nagrody za punkty kanału, kurs w kasynie i filtr kamerki za gold. Samo !kup: lista, !kup cena [nazwa]: cena. Zakup raz na 30 min, sklep co 10 min.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 10,
-     "globalCooldown": 0,
-     "requirement": "Prestiż 2"
-    },
-    {
      "name": "!koło",
      "aliases": [
       "!kolo",
       "!spin"
      ],
      "usage": "!koło",
-     "description": "[Prestiż 3] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 000-10 000 golda i EXP, nagroda z puli, 67, nic albo timeout.",
+     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 000-10 000 golda i EXP, nagroda z puli, 67, nic albo timeout.",
      "platforms": [
       "twitch",
       "youtube"
      ],
      "cooldown": 60,
      "globalCooldown": 0,
-     "requirement": "Prestiż 3"
+     "requirement": "Prestiż 2"
     },
     {
      "name": "!skrzynka",
@@ -615,40 +602,40 @@
       "!opening"
      ],
      "usage": "!skrzynka",
-     "description": "[Prestiż 3] opening skrzynki za 500 golda, raz na 60 s (wspólnie z kołem). Te same nagrody co w kole.",
+     "description": "[Prestiż 2] opening skrzynki za 500 golda, raz na 60 s (wspólnie z kołem). Te same nagrody co w kole.",
      "platforms": [
       "twitch",
       "youtube"
      ],
      "cooldown": 60,
      "globalCooldown": 0,
-     "requirement": "Prestiż 3"
+     "requirement": "Prestiż 2"
     },
     {
      "name": "!tts",
      "aliases": [],
      "usage": "!tts <wiadomość>",
-     "description": "[Prestiż 4] bot czyta Twoją wiadomość na głos za 1 000 golda, raz na 5 min. Bez linków i zakazanych słów; odmowa oddaje gold.",
+     "description": "[Prestiż 3] bot czyta Twoją wiadomość na głos za 1 000 golda, raz na 5 min. Bez linków i zakazanych słów; odmowa oddaje gold.",
      "platforms": [
       "twitch",
       "youtube"
      ],
      "cooldown": 300,
      "globalCooldown": 0,
-     "requirement": "Prestiż 4"
+     "requirement": "Prestiż 3"
     },
     {
      "name": "!timeout",
      "aliases": [],
      "usage": "!timeout <nick>",
-     "description": "[Prestiż 5] głosowanie za timeoutem, inni głosują samym !timeout.",
+     "description": "[Prestiż 4] głosowanie za timeoutem, inni głosują samym !timeout.",
      "platforms": [
       "twitch",
       "youtube"
      ],
      "cooldown": 5,
      "globalCooldown": 0,
-     "requirement": "Prestiż 5"
+     "requirement": "Prestiż 4"
     }
    ]
   },
