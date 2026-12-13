@@ -625,6 +625,19 @@
      "requirement": "Prestiż 3"
     },
     {
+     "name": "!tts",
+     "aliases": [],
+     "usage": "!tts <wiadomość>",
+     "description": "[Prestiż 4] bot czyta Twoją wiadomość na głos za 1 000 golda, raz na 5 min. Bez linków i zakazanych słów; odmowa oddaje gold.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 300,
+     "globalCooldown": 0,
+     "requirement": "Prestiż 4"
+    },
+    {
      "name": "!timeout",
      "aliases": [],
      "usage": "!timeout <nick>",
@@ -957,18 +970,6 @@
      ],
      "cooldown": 0,
      "globalCooldown": 60,
-     "requirement": null
-    },
-    {
-     "name": "!tts",
-     "aliases": [],
-     "usage": "!tts",
-     "description": "jak działa TTS: co bot przeczyta, a czego nie.",
-     "platforms": [
-      "twitch"
-     ],
-     "cooldown": 5,
-     "globalCooldown": 5,
      "requirement": null
     },
     {
