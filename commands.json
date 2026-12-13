@@ -1012,19 +1012,6 @@
      "requirement": null
     },
     {
-     "name": "!streamtime",
-     "aliases": [],
-     "usage": "!streamtime [opcjonalnie: twitch|yt]",
-     "description": "łączny czas streamów.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 10,
-     "globalCooldown": 10,
-     "requirement": null
-    },
-    {
      "name": "!boss",
      "aliases": [
       "!b"
