@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "categories": [
   {
    "name": "Czat",
@@ -450,7 +450,7 @@
   },
   {
    "name": "Rangi",
-   "blurb": "Komendy za rangę i prestiż, sklep za gold",
+   "blurb": "Komendy za rangę i prestiż, też dla postaci RPG",
    "commands": [
     {
      "name": "!debil",
@@ -580,6 +580,36 @@
      "requirement": "Ranga Alfa i Omega"
     },
     {
+     "name": "!orkbic",
+     "aliases": [
+      "!orkbić"
+     ],
+     "usage": "!orkbic",
+     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !klasa). Wygrana: gold, EXP i PD. Porażka: kilka minut leczenia.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 30,
+     "globalCooldown": 0,
+     "requirement": "Prestiż 1"
+    },
+    {
+     "name": "!wyprawa",
+     "aliases": [
+      "!ekspedycja"
+     ],
+     "usage": "!wyprawa",
+     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą, czasem ranny. !wyprawa zakończ: wcześniejszy powrót, ale mniejsza nagroda.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 15,
+     "globalCooldown": 0,
+     "requirement": "Ranga Sigma"
+    },
+    {
      "name": "!koło",
      "aliases": [
       "!kolo",
@@ -641,7 +671,7 @@
   },
   {
    "name": "RPG",
-   "blurb": "Postać, walki, wyprawy i rajd na bossa",
+   "blurb": "Postać, klasa, respec i rajd na bossa",
    "commands": [
     {
      "name": "!klasa",
@@ -649,7 +679,7 @@
       "!class"
      ],
      "usage": "!klasa [1-4 albo random]",
-     "description": "tworzysz postać: 1 Wojownik, 2 Łucznik, 3 Mag, 4 Kleryk; random = losowa, samo !klasa = lista klas.",
+     "description": "tworzysz postać: 1 Wojownik, 2 Łucznik, 3 Mag, 4 Kleryk; random = losowa.",
      "platforms": [
       "twitch",
       "youtube"
@@ -672,36 +702,6 @@
      "cooldown": 5,
      "globalCooldown": 0,
      "requirement": null
-    },
-    {
-     "name": "!orkbic",
-     "aliases": [
-      "!orkbić"
-     ],
-     "usage": "!orkbic",
-     "description": "[Prestiż 1] walka z losowym potworem. Wygrana: gold, EXP i PD. Porażka: kilka minut leczenia.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 30,
-     "globalCooldown": 0,
-     "requirement": "Prestiż 1"
-    },
-    {
-     "name": "!wyprawa",
-     "aliases": [
-      "!ekspedycja"
-     ],
-     "usage": "!wyprawa",
-     "description": "[Ranga Sigma] wyprawa RPG, wracasz sam z nagrodą, czasem ranny. !wyprawa zakończ: wcześniejszy powrót, ale mniejsza nagroda.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 15,
-     "globalCooldown": 0,
-     "requirement": "Ranga Sigma"
     },
     {
      "name": "!respec",
