@@ -492,6 +492,21 @@
      "requirement": "Ranga Sigma"
     },
     {
+     "name": "!wyprawa",
+     "aliases": [
+      "!ekspedycja"
+     ],
+     "usage": "!wyprawa",
+     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą, czasem ranny. !wyprawa zakończ: wcześniejszy powrót, ale mniejsza nagroda.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 15,
+     "globalCooldown": 0,
+     "requirement": "Ranga Sigma"
+    },
+    {
      "name": "!trawa",
      "aliases": [],
      "usage": "!trawa",
@@ -593,21 +608,6 @@
      "cooldown": 30,
      "globalCooldown": 0,
      "requirement": "Prestiż 1"
-    },
-    {
-     "name": "!wyprawa",
-     "aliases": [
-      "!ekspedycja"
-     ],
-     "usage": "!wyprawa",
-     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą, czasem ranny. !wyprawa zakończ: wcześniejszy powrót, ale mniejsza nagroda.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 15,
-     "globalCooldown": 0,
-     "requirement": "Ranga Sigma"
     },
     {
      "name": "!koło",
