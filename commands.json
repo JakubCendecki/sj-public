@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "categories": [
   {
    "name": "Czat",
@@ -497,7 +497,7 @@
       "!ekspedycja"
      ],
      "usage": "!wyprawa",
-     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą, czasem ranny. !wyprawa zakończ: wcześniejszy powrót, ale mniejsza nagroda.",
+     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą. Ranny też rusza, wyprawa trwa o czas rany dłużej. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
      "platforms": [
       "twitch",
       "youtube"
@@ -600,12 +600,12 @@
       "!orkbić"
      ],
      "usage": "!orkbic",
-     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !klasa). Wygrana: gold, EXP i PD. Porażka: kilka minut leczenia.",
+     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !klasa). Wygrana: gold, EXP i PD. Porażka: trochę PD i kilka minut opatrywania ran (walczysz dalej, ale trudniej).",
      "platforms": [
       "twitch",
       "youtube"
      ],
-     "cooldown": 30,
+     "cooldown": 60,
      "globalCooldown": 0,
      "requirement": "Prestiż 1"
     },
@@ -724,7 +724,7 @@
       "!atk"
      ],
      "usage": "!atak",
-     "description": "rajd na bossa: gdy masz postać RPG, wpisz raz, dalej bijesz sam, szybciej z wyższym poziomem. Wygrana: gold i EXP. Porażka: kilka minut leczenia.",
+     "description": "rajd na bossa: gdy masz postać RPG, wpisz raz, dalej bijesz sam, szybciej z wyższym poziomem. Wygrana: gold i EXP. Porażka: boss ucieka, bez kary.",
      "platforms": [
       "twitch",
       "youtube"
