@@ -497,7 +497,7 @@
       "!ekspedycja"
      ],
      "usage": "!wyprawa",
-     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą. Ranny też rusza, wyprawa trwa o czas rany dłużej. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
+     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą. Ranny też rusza (wyprawa dłuższa o czas rany), w trakcie rajdu nie. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
      "platforms": [
       "twitch",
       "youtube"
@@ -600,7 +600,7 @@
       "!orkbić"
      ],
      "usage": "!orkbic",
-     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !klasa). Wygrana: gold, EXP i PD. Porażka: trochę PD i kilka minut opatrywania ran (walczysz dalej, ale trudniej).",
+     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !klasa). Wygrana: gold, EXP i PD. Porażka: +1 PD i opatrywanie ran (walczysz dalej, ale trudniej; kolejna porażka je wydłuża).",
      "platforms": [
       "twitch",
       "youtube"
@@ -679,7 +679,7 @@
       "!class"
      ],
      "usage": "!klasa [1-4 albo random]",
-     "description": "tworzysz postać: 1 Wojownik, 2 Łucznik, 3 Mag, 4 Kleryk; random = losowa.",
+     "description": "tworzysz postać: 1 Wojownik (bije mocniej), 2 Łucznik (więcej krytyków), 3 Mag (podpala), 4 Kleryk (osłabia bossa wszystkim). random = losowa.",
      "platforms": [
       "twitch",
       "youtube"
@@ -709,7 +709,7 @@
       "!odnowa"
      ],
      "usage": "!respec",
-     "description": "od razu porzucasz klasę; raz na 7 dni.",
+     "description": "od razu porzucasz klasę; raz na 7 dni, nie w trakcie wyprawy ani rajdu.",
      "platforms": [
       "twitch",
       "youtube"
@@ -724,7 +724,7 @@
       "!atk"
      ],
      "usage": "!atak",
-     "description": "rajd na bossa: gdy masz postać RPG, wpisz raz, dalej bijesz sam, szybciej z wyższym poziomem. Wygrana: gold i EXP. Porażka: boss ucieka, bez kary.",
+     "description": "rajd na bossa dla postaci RPG: wpisz raz, dalej bijesz sam (szybciej z poziomem, ranny wolniej), każda klasa ma swój efekt. Wygrana: gold i EXP. Porażka: bez kary.",
      "platforms": [
       "twitch",
       "youtube"
