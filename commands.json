@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "categories": [
   {
    "name": "Czat",
@@ -709,7 +709,7 @@
       "!odnowa"
      ],
      "usage": "!respec",
-     "description": "od razu porzucasz klasę; raz na 7 dni, nie w trakcie wyprawy ani rajdu.",
+     "description": "od razu porzucasz klasę; od poz. 5 dostajesz gold i EXP za porzucony poziom; raz na 7 dni, nie w trakcie wyprawy ani rajdu.",
      "platforms": [
       "twitch",
       "youtube"
